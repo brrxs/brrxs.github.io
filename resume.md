@@ -110,7 +110,7 @@
       <span class="timeline-dates">Sep 2025 – Dec 2025</span>
     </div>
     <div class="timeline-meta">Santiago, Chile</div>
-    <div class="timeline-desc">Analyzed complex survey data (stratified sampling) and conducted Latent Class Analysis to identify attitudinal typologies toward income tax legitimacy. Contributed to manuscript development for an edited volume.</div>
+    <div class="timeline-desc">Analyzed complex survey data (stratified sampling) and conducted Latent Class Analysis to identify attitudinal typologies toward income tax legitimacy. Produced model-based statistical visualizations and advised on model selection, interpretation, and presentation of findings for an edited volume.</div>
   </div>
 
   <div class="timeline-item">
@@ -121,7 +121,7 @@
       <span class="timeline-dates">Mar 2024 – Nov 2025</span>
     </div>
     <div class="timeline-meta">Santiago, Chile</div>
-    <div class="timeline-desc">Modeled civic engagement trajectories from retrospective longitudinal survey data. Applied optimal matching and clustering (TraMineR), multinomial logistic regression, and robustness analyses. Authored Master's thesis; derived manuscript under review at <em>Voluntas</em>.</div>
+    <div class="timeline-desc">Modeled civic engagement trajectories from retrospective longitudinal survey data. Applied optimal matching and clustering (TraMineR), multinomial logistic regression, and robustness analyses. Authored Master's thesis; derived manuscript in revise-and-resubmit at <em>Voluntas</em>.</div>
   </div>
 
   <div class="timeline-item">
@@ -201,7 +201,7 @@
     <span class="timeline-dot"></span>
     <div class="timeline-header">
       <span class="timeline-org">Pontificia Universidad Católica de Chile</span>
-      <span class="timeline-role">MSc. in Sociology</span>
+      <span class="timeline-role">M.A. in Sociology</span>
       <span class="timeline-dates">Mar 2023 – Jan 2025</span>
     </div>
     <div class="timeline-meta">Graduated with highest distinction · GPA 6.5/7</div>
@@ -215,7 +215,7 @@
       <span class="timeline-role">B.Sc. in Sociology</span>
       <span class="timeline-dates">Mar 2019 – Jan 2025</span>
     </div>
-    <div class="timeline-meta">GPA 6/7</div>
+    <div class="timeline-meta">GPA 6.0/7</div>
     <div class="timeline-desc">Training in survey research methods, quantitative data analysis, and computational approaches to social research.</div>
   </div>
 
@@ -225,33 +225,35 @@
 
 ## Publications
 
-**Barrientos, T.**, Biehl, A. (2026). "Life Course Trajectories of Civic Engagement: Evidence from Chile". *Voluntas* (Under review)
+**Barrientos, T.**, Biehl, A. (2026). "Life Course Trajectories of Civic Engagement: Evidence from Chile". *Voluntas* (Revise & resubmit, Nov. 2026)
 
-Méndez, N., **Barrientos, T.**, Vergara, C. (2025). "Informal Territory and Housing Trajectories of LGBT+ People: The Laurelia Arcoíris Settlement, Tomé, Chile". *INVI* (Accepted pending minor revisions)
+Méndez, N., **Barrientos, T.**, Vergara, C. (2025). "Informal Territory and Housing Trajectories of LGBT+ People: The Laurelia Arcoíris Settlement, Tomé, Chile". *INVI* (Revise & resubmit, Sept. 2026)
 
-Bustamante, G., **Barrientos, T.** (2026). "Picking Sides: Systematic Value Leaning across AI Companies". Working paper, intended for the special issue on Culture and Artificial Intelligence, *PNAS Nexus*
+Bustamante, G., **Barrientos, T.** (2026). "Picking Sides: Systematic Value Leaning across AI Companies". *PNAS Nexus* (Under review)
+
+**Barrientos, T.**, Bustamante, G. (2026). "What Can Be Sung: Lyric Change in Hot 100 Entries across Chart Regimes". Work in progress (data preparation)
 
 ---
 
 ## Conferences
 
-**Barrientos, T.**, Bustamante, G. "Chilean Musical Lyrics: Thematic Structure and Evolution over the Last 25 Years, Evidence from Structural Topic Modelling", *XLVIII Jornadas Nacionales de Estadística (JNE)*, Valparaíso, Chile (2026). Oral presentation.
+**Barrientos, T.**, Bustamante, G. "Chilean Musical Lyrics: Thematic Structure and Evolution over the Last 25 Years, Evidence from Structural Topic Modelling", *XLVIII Jornadas Nacionales de Estadística (JNE) 2026*, Valparaíso, Chile (2026). Oral presentation.
 
-**Barrientos, T.** "Life Course Trajectories of Civic Engagement: Evidence from Chile", *LaPolMeth Conference: Latin American Political Methodology Meeting*, Viña del Mar, Chile (2025). Poster.
+**Barrientos, T.** "Life Course Trajectories of Civic Engagement: Evidence from Chile", *LaPolMeth Conference 2025: Latin American Political Methodology Meeting*, Viña del Mar, Chile (2025). Poster.
 
-**Barrientos, T.** "The Trajectories of Civic Participation in Santiago, Chile: Perspectives from the Life Course", *La Tríada — International Congress on Interdisciplinary Research and Education*, Santiago, Chile (2024). Poster.
+**Barrientos, T.** "The Trajectories of Civic Participation in Santiago, Chile: Perspectives from the Life Course", *La Tríada 2024 — International Congress on Interdisciplinary Research and Education*, Santiago, Chile (2024). Poster.
 
 ---
 
 ## Skills
 
-**Programming & Statistical Software** — R (advanced), Stata (advanced), Python (advanced), SQL (basic), LaTeX, R Markdown, Power BI, Git
+**Programming & Statistical Software** — R (advanced), Stata (advanced), Python (advanced), SQL (basic), LaTeX, Markdown, Power BI, Git
 
 **Quantitative & Computational Methods** — Sequence analysis · Event history analysis · Multilevel modeling · SEM · Causal inference (DiD, RDD, IV) · Latent Class Analysis · GLM · Cross-sectional and longitudinal modeling · NLP · Digital trace data analysis
 
 **Research Competencies** — Complex survey design · Data cleaning and reproducible workflows · Academic writing · Literature review · Interdisciplinary collaboration
 
-**Languages** — Spanish (native) · English (advanced)
+**Languages** — Spanish (native) · English (advanced, TOEFL iBT 107/120, Jan 2026)
 
 ---
 

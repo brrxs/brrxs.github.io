@@ -85,6 +85,31 @@
   </div>
 </div>
 
+## 2025
+
+<div class="publication-card" data-tags="r sequence-analysis">
+  <div class="publication-content">
+    <h3 class="publication-title">
+      <a href="projects/lapolmeth2025.html" class="publication-link">Life Course Trajectories of Civic Engagement</a>
+    </h3>
+    <div class="publication-venue">Poster · Sequence Analysis · LaPolMeth 2025</div>
+    <div class="publication-authors">
+      Civic engagement trajectories from ages 15 to 60 among Santiago residents born 1940–1960,
+      reconstructed from retrospective life-history data with sequence analysis and Ward clustering.
+      Four trajectories emerge, and are related to current institutional and interpersonal trust.
+    </div>
+    <div class="publication-tags">
+      <div class="project-themes">
+        <span class="tag tag-theme" data-tag="r">R</span>
+        <span class="tag tag-theme" data-tag="sequence-analysis">Sequence Analysis</span>
+      </div>
+      <div class="project-links">
+        <a href="projects/lapolmeth2025.html" class="tag tag-notebook">POSTER</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!--
 <div class="publication-card" data-tags="python nlp digital-trace">
   <div class="publication-content">
